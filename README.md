@@ -1,5 +1,7 @@
 # dragoncourt.neocities.org
 
+![dragoncourt: a neon city block with a glowing CRT inside and a dragon over the rooftops](https://res.cloudinary.com/de1eajx01/image/upload/f_auto,q_auto,w_1200/assets/repos/neocities-dragoncourt)
+
 The outpost site: hand-written HTML, one stylesheet, one small script, published to
 Neocities. Nothing is generated — `site/` **is** the artifact, so what you edit is what
 gets served.
